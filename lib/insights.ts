@@ -2,6 +2,8 @@ export type Insight = {
   slug: string
   category: "Web Design" | "SEO"
   title: string
+  metaTitle?: string
+  metaDescription?: string
   excerpt: string
   date: string
   isoDate: string
@@ -9,7 +11,8 @@ export type Insight = {
   image: string
   alt: string
   intro: string
-  sections: { heading: string; paragraphs: string[]; bullets?: string[] }[]
+  sections: { heading: string; paragraphs: string[]; bullets?: string[]; ordered?: boolean }[]
+  faqs?: { question: string; answer: string }[]
   table?: { caption: string; headers: string[]; rows: string[][] }
   related: string[]
 }
@@ -168,6 +171,80 @@ export const insights: Insight[] = [
     ],
     table: { caption: "Typical affordable web design routes for small businesses", headers: ["Route", "Typical budget", "Best for", "Main trade-off"], rows: [["DIY website builder", "Under £500", "Testing an idea or launching quickly", "You manage the copy, design and troubleshooting"], ["Freelance web designer", "£800–£2,500", "Small businesses wanting a professional lead-generation site", "Capacity and turnaround depend on the freelancer"], ["Web design agency", "£3,000+", "Complex websites, e-commerce or larger teams", "Higher overheads and a larger project process"]] },
     related: ["how-much-does-a-website-cost", "how-to-write-a-service-page-that-ranks", "website-content-planning-for-small-business"]
+  },
+  {
+    slug: "barnstaple-website-cost",
+    category: "Web Design",
+    title: "How much does a website cost in Barnstaple?",
+    metaTitle: "How Much Does a Website Cost in Barnstaple?",
+    metaDescription: "How much does a website cost in Barnstaple? A local studio explains the £800–£2,500 range, what pushes a quote up or down, and what to ask before you sign.",
+    excerpt: "How much does a website cost in Barnstaple? A local studio explains the £800–£2,500 range, what pushes a quote up or down, and what to ask before you sign.",
+    date: "3 December 2026",
+    isoDate: "2026-12-03",
+    readTime: "6 min read",
+    image: "/images/barnstaple-reflected-in-water.webp",
+    alt: "Barnstaple town centre reflected in the River Taw at sunset",
+    intro: "It’s the first question most Barnstaple businesses ask us, and it’s a fair one. If you’re a trader on Boutport Street, a trades firm out at Roundswell or Pottington, or a small service business in Sticklepath, Bickington or Fremington, you don’t need a sales pitch—you need a straight answer.",
+    sections: [
+      {
+        heading: "What drives the cost up—and down",
+        paragraphs: [
+          "**Number of pages.** A clear five-page site—home, a page per main service, about and contact—costs less than a site with a page for every service in every town you cover.",
+          "**Content.** If you can supply good photos and roughly written text, that saves time. If the words need writing from scratch, or old content needs moving from a tired site, that adds to the job—and it’s often money well spent, because the words turn a visit into an enquiry.",
+          "**Functionality.** A brochure site is straightforward. Online booking, e-commerce, membership areas or integrations with other systems all add design, build and testing time.",
+          "**Design.** A clean, well-structured design built around your branding costs less than a completely bespoke design with custom illustration and animation on every page.",
+          "**SEO groundwork.** Sensible page structure, proper headings and pages written around the questions your customers actually ask should be part of the build, not an extra. That’s how [web design in Barnstaple](/) earns its keep after launch day—a site nobody can find is cheap at any price."
+        ]
+      },
+      {
+        heading: "The £800–£2,500 range, broken down",
+        paragraphs: [
+          "Towards the **lower end**—roughly £800 to £1,200—expect a focused site for a business that knows what it offers: a strong homepage, a small number of service pages, a contact route that works properly on mobile, and the technical basics done right. This suits sole traders and new businesses across Barnstaple, from Seven Brethren to Fremington, who need to look credible and be contactable.",
+          "In the **middle**—around £1,200 to £1,800—you get more pages, help with the copy, and more thought given to local search: separate pages for your services and the areas you cover, whether that’s Bideford, Braunton, South Molton, Ilfracombe or Croyde.",
+          "Towards the **top end**—£1,800 to £2,500—the site is doing more: more content, e-commerce or booking functionality, or content migrated from an old site in a redesign.",
+          "Above that range, you’re usually into larger projects or complex e-commerce, and a good designer should tell you honestly if that’s what you need. Below it, be careful: a very cheap site that you don’t own, can’t update, or that locks basic features behind monthly upgrades usually costs more in the long run. Our [local web design service for Barnstaple businesses](/web-design-barnstaple) explains how we scope a project before work begins, so the figure you’re given is the figure you pay."
+        ]
+      },
+      {
+        heading: "What Barnstaple traders most often get wrong",
+        paragraphs: ["We see the same handful of mistakes locally:"],
+        bullets: [
+          "Buying on the headline price alone, without asking who owns the domain, the website and the content if you ever want to move.",
+          "A site built for desktop when most of their customers are searching on a phone, often on the move.",
+          "No clear next step. The site looks fine, but a visitor can’t quickly find a phone number, a quote form or a reason to choose that business.",
+          "Treating Google as an afterthought. If local search matters to you—and for a Barnstaple business it usually does—the structure and content that help you show up locally need to be planned in from the start.",
+          "Paying monthly, forever, for very little. Hosting and support are normal. Charges that were never explained in the original quote are not."
+        ]
+      },
+      {
+        heading: "What to ask before you sign",
+        paragraphs: ["Before you agree to any quote—ours included—ask:"],
+        ordered: true,
+        bullets: [
+          "Is the total scope written down, including content, revisions and launch support?",
+          "Who owns the domain, the website and the content at the end?",
+          "What are the ongoing costs, exactly, and what do they cover?",
+          "How will the site be set up for local search in Barnstaple and North Devon?",
+          "What do you need from me, and by when, to keep the project on track?"
+        ]
+      },
+      {
+        heading: "How long does it take?",
+        paragraphs: [
+          "Most projects take **1–2 months** from brief to launch. A focused site with content ready can move faster; a larger site, or one where feedback takes time, sits at the longer end. A realistic timescale should be agreed at the start, so you know what happens at each stage.",
+          "We’ve built websites for local businesses and organisations including RJH Construction, RCS Tuning, Meg Scoins, Withymead Cottage and the School of Reflexology, working from our base in Bishops Tawton. We work remotely with businesses in Barnstaple, across Devon and the UK. To talk a project through, start with our [Barnstaple web design page](/web-design-barnstaple) or email info@dreampixel.co.uk."
+        ]
+      }
+    ],
+    faqs: [
+      { question: "How much does a website cost in Barnstaple?", answer: "For most small businesses, between £800 and £2,500 for a focused, professionally built site. The final figure depends on pages, content, functionality and how much help you need with copy and local SEO. You should get a clear scope and an honest quote before work begins." },
+      { question: "How long will my website take to build?", answer: "Most projects take 1–2 months. Timescales depend on the size of the site, the content needed and how quickly feedback comes back, and should be agreed at the start." },
+      { question: "Can you redesign my existing website?", answer: "Yes. A redesign can improve your messaging, mobile usability, speed, accessibility and how easily people can find and contact you. Often the content and structure need as much attention as the design itself." },
+      { question: "Can you build an e-commerce website?", answer: "Yes. We can plan and build an online shop around your products and customers. E-commerce sits towards the top of the cost range above, because there’s more to set up, test and explain before launch." },
+      { question: "Will my business show up on Google locally?", answer: "A website alone doesn’t guarantee rankings, but building local SEO into the structure, content and technical setup from the start gives you the best chance of showing up when people in Barnstaple and across North Devon search for what you do." },
+      { question: "Can we work together remotely?", answer: "Yes. Dream Pixel is based in Bishops Tawton, Barnstaple, and works remotely with businesses across Devon and the UK." }
+    ],
+    related: ["affordable-web-design-small-business-costs", "local-seo-for-devon-businesses", "how-much-does-a-website-cost"]
   }
 ]
 
