@@ -27,6 +27,7 @@ export default defineConfig({
         status: z.enum(["draft", "published"]).default("published"),
         next: z.string().optional(),
         quote: z.string().optional(),
+        metaDescription: z.string().optional(),
         quoteAttribution: z.string().optional(),
       }),
     }),
