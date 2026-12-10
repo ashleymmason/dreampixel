@@ -25,4 +25,6 @@ externalUrl: https://thesolidstrikearena.co.uk
 layout: feature
 status: published
 next: rcs-tuning
+quote: "We’ve been working with Ashley at Dream Pixel for a few years now and couldn’t recommend him highly enough. Ashley initially helped us repair our existing website and give it a much-needed fresh look, before going on to design and build our brand-new website, complete with an integrated online shop. Throughout the entire process, Ashley has been incredibly helpful, approachable and patient, always happy to answer questions and offer advice. He’s taken the time to understand our business and what we wanted to achieve, making the whole experience an absolute pleasure. We’re really pleased with the end result and look forward to continuing to work with him as our business grows. If you’re looking for a reliable, knowledgeable and genuinely helpful website designer, we would highly recommend Ashley at Dream Pixel. Thanks again for all your hard work!"
+quoteAttribution: Jason · The Solid Strike Arena · Trustpilot review, December 2026
 ---

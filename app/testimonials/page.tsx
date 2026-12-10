@@ -3,6 +3,11 @@ import { ArrowDownRight, ArrowUpRight, Quote } from "lucide-react"
 
 const testimonials = [
   {
+    name: "Jason",
+    business: "The Solid Strike Arena",
+    quote: "We’ve been working with Ashley at Dream Pixel for a few years now and couldn’t recommend him highly enough. Ashley initially helped us repair our existing website and give it a much-needed fresh look, before going on to design and build our brand-new website, complete with an integrated online shop. Throughout the entire process, Ashley has been incredibly helpful, approachable and patient, always happy to answer questions and offer advice. He’s taken the time to understand our business and what we wanted to achieve, making the whole experience an absolute pleasure. We’re really pleased with the end result and look forward to continuing to work with him as our business grows. If you’re looking for a reliable, knowledgeable and genuinely helpful website designer, we would highly recommend Ashley at Dream Pixel. Thanks again for all your hard work!",
+  },
+  {
     name: "Carole Winter",
     business: "Withymead Cottage",
     quote: "Dream Pixel created a new website for our business, the website has everything we asked for and more, it is professional, user friendly and stands out from the crowd. We have found that any small changes we require are implemented quickly so the site remains current at all times. We highly recommend Dream Pixel and would not hesitate to contact them anytime.",
@@ -82,7 +87,7 @@ export default function TestimonialsPage() {
 
       <section className="px-6 py-20 md:px-12 md:py-32">
         <div className="container">
-          <div className="mb-14 flex items-end justify-between gap-6 border-b border-border pb-6"><div><p className="eyebrow mb-4 text-primary">The proof / 02</p><h2 className="font-display text-5xl font-bold leading-none tracking-[-0.06em] md:text-7xl">From the people<br /><span className="text-accent">behind the projects.</span></h2></div><span className="hidden font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground md:block">07 testimonials</span></div>
+          <div className="mb-14 flex items-end justify-between gap-6 border-b border-border pb-6"><div><p className="eyebrow mb-4 text-primary">The proof / 02</p><h2 className="font-display text-5xl font-bold leading-none tracking-[-0.06em] md:text-7xl">From the people<br /><span className="text-accent">behind the projects.</span></h2></div><span className="hidden font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground md:block">08 testimonials</span></div>
           <div className="grid gap-5 md:grid-cols-2">
             {testimonials.map((testimonial, index) => (
               <article key={testimonial.name} className={`flex flex-col justify-between border border-border p-6 md:p-8 ${index === 0 ? "md:col-span-2 md:min-h-72" : "min-h-64"}`}>

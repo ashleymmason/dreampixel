@@ -26,6 +26,8 @@ export default defineConfig({
         layout: z.enum(["feature", "split", "split-reverse"]).default("split"),
         status: z.enum(["draft", "published"]).default("published"),
         next: z.string().optional(),
+        quote: z.string().optional(),
+        quoteAttribution: z.string().optional(),
       }),
     }),
   },
