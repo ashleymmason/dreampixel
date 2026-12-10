@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next"
 import { insights } from "@/lib/insights"
 import { serviceSlugs } from "@/lib/services"
 import { cms } from "@/lib/cms"
+import { sectorSlugs } from "@/lib/sectors"
 
 const siteUrl = "https://www.dreampixel.co.uk"
 const routes = ["/", "/about", "/portfolio", "/services", "/contact", "/locations", "/testimonials", "/glossary", "/insights", "/insights/web-design", "/insights/seo"]
@@ -17,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...serviceSlugs.map((slug) => ({ url: `${siteUrl}/services/${slug}`, lastModified: siteLastModified })),
     ...workSlugs.map((slug) => ({ url: `${siteUrl}/work/${slug}`, lastModified: siteLastModified })),
     ...cmsWorkSlugs.map((slug) => ({ url: `${siteUrl}/work/${slug}`, lastModified: siteLastModified })),
+    ...sectorSlugs.map((slug) => ({ url: `${siteUrl}/sectors/${slug}`, lastModified: siteLastModified })),
     ...insights.map((item) => ({ url: `${siteUrl}/insights/${item.slug}`, lastModified: new Date(item.isoDate) })),
     ...locationSlugs.map((slug) => ({ url: `${siteUrl}/web-design-${slug}`, lastModified: siteLastModified })),
   ]
