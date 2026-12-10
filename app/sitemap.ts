@@ -6,7 +6,7 @@ import { cms } from "@/lib/cms"
 const siteUrl = "https://www.dreampixel.co.uk"
 const routes = ["/", "/about", "/portfolio", "/services", "/contact", "/locations", "/testimonials", "/glossary", "/insights", "/insights/web-design", "/insights/seo"]
 const workSlugs = ["rcs-tuning", "truck-bracket", "withymead-cottage", "rjh-construction", "bandpress", "capstones-lookout", "upcoming-bands", "bishops-tawton", "meg-scoins"]
-const locationSlugs = ["barnstaple", "north-devon", "bideford", "exeter", "plymouth", "torquay"]
+const locationSlugs = ["barnstaple", "north-devon", "bideford", "braunton", "ilfracombe", "south-molton", "exeter", "plymouth", "torquay"]
 const siteLastModified = new Date("2026-09-29")
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

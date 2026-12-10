@@ -27,6 +27,21 @@ const copy: Record<string, { title: string; description: string }> = {
     description:
       "Web design for Plymouth businesses from Dream Pixel, a Devon studio. Fast, search-ready websites, redesigns and SEO built to generate enquiries.",
   },
+  braunton: {
+    title: "Web Design Braunton | Websites & Local SEO",
+    description:
+      "Web design in Braunton by Dream Pixel, a North Devon studio near Barnstaple. Fast, search-ready websites, e-commerce and local SEO for surf-coast businesses.",
+  },
+  ilfracombe: {
+    title: "Web Design Ilfracombe | Websites & Local SEO",
+    description:
+      "Web design in Ilfracombe by Dream Pixel, a North Devon studio. Fast, search-ready websites, redesigns and local SEO for harbour and tourism businesses.",
+  },
+  "south-molton": {
+    title: "Web Design South Molton | Websites & Local SEO",
+    description:
+      "Web design in South Molton by Dream Pixel, a North Devon studio. Fast, search-ready websites, redesigns and local SEO for market town businesses.",
+  },
   torquay: {
     title: "Web Design Torquay | Websites & SEO",
     description:
