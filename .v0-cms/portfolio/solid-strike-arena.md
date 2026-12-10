@@ -2,23 +2,25 @@
 name: The Solid Strike Arena
 industry: Airsoft / Entertainment
 services: Web design / WooCommerce / E-commerce
-description: A polished digital home bringing an airsoft arena, entertainment activities and online store together.
+description: A brand-new website and integrated online shop for Barnstaple's airsoft and entertainment arena.
 image: /images/portfolio/solid-strike-arena.png
 alt: Custom website and WooCommerce store for The Solid Strike Arena
-headline: One sharper digital destination for the arena and the shop.
-intro: The Solid Strike Arena needed one professional digital home for its airsoft venue, activities and online store. We brought the main site and WooCommerce shop together in a custom-designed experience that helps visitors explore the arena, find key information and browse gear.
-challenge: With an arena, activities, events and a specialist store to present, the challenge was to bring distinct visitor journeys into one clear, professional website without making the experience feel fragmented.
-approach: We created a bespoke WordPress experience that balances venue discovery with a full WooCommerce shop. A custom mega menu connects activities, memberships, events and shop categories, while tailored design and features give the combined site a cohesive, polished feel.
+headline: One home for the arena, the activities and the shop.
+intro: Dream Pixel has worked with The Solid Strike Arena in Barnstaple for several years, first repairing and refreshing its existing website before designing and building a brand-new site with an integrated online shop. The result brings the venue, its activities and its store together in one professional destination.
+challenge: The arena had a lot to bring together. Visitors arrive for activities such as airsoft, the shooting range and driving simulators, while shoppers browse specialist gear, and some of that gear is regulated. Realistic imitation firearms can only be sold to buyers with a valid UKARA defence, so the shop needed those compliance checks built in rather than bolted on, without making the whole experience feel fragmented.
+approach: We built a bespoke WordPress and WooCommerce experience around both journeys. A custom mega menu connects activities, memberships, events and shop categories, square photo category tiles make the store easy to browse, and the buying journey handles the specialist rules of the business, including UKARA defence numbers on gun product pages and at checkout, photo ID upload and 18+ confirmation, UK-only delivery at one flat rate, and free collection in store.
 deliverables:
-  - Combined main website and online store
-  - Custom website design and development
-  - WooCommerce store implementation
+  - Brand-new website design and build
+  - Integrated WooCommerce online shop
   - Custom mega menu and category navigation
-  - Tailored features for arena and store journeys
+  - UKARA defence checks on product pages and at checkout
+  - Photo ID upload and 18+ confirmation at checkout
+  - Flat-rate UK delivery and free in-store collection
+  - Customer testimonials page
   - Responsive experience across devices
-details: The build brings the arena and store together in one destination rather than sending visitors between separate sites. Clear navigation makes activities and venue information easy to reach, while the mega menu gives shoppers a direct route into product categories. Custom WooCommerce features support the needs of the business and keep the overall experience consistent.
-result: A more professional, cohesive online destination for discovering The Solid Strike Arena and shopping for airsoft gear.
-technology: WordPress / WooCommerce / Custom design / Mega menu / Responsive UX
+details: The relationship behind the build matters too. As Jason from The Solid Strike Arena put it in his Trustpilot review, Dream Pixel first helped repair the existing website and give it a much-needed fresh look, before going on to design and build the brand-new website, complete with an integrated online shop, and the whole experience was an absolute pleasure.
+result: A professional, cohesive new home for The Solid Strike Arena, launched in December 2026, that Jason and his team are really pleased with, and a shop that handles the rules of selling airsoft gear properly.
+technology: WordPress / WooCommerce / Custom design / Mega menu / UKARA checkout checks
 externalUrl: https://thesolidstrikearena.co.uk
 layout: feature
 status: published
