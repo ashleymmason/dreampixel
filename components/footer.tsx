@@ -5,7 +5,7 @@ import { ArrowUpRight } from "lucide-react"
 const explore = [["Work", "/portfolio"], ["Services", "/services"], ["About", "/about"], ["Insights", "/insights"], ["Testimonials", "/testimonials"], ["Dictionary", "/glossary"], ["Contact", "/contact"]]
 const services = [["Web Design", "/services/web-design"], ["Development", "/services/website-development"], ["E-commerce", "/services/ecommerce"], ["SEO", "/services/seo"], ["Local SEO", "/services/local-seo"], ["Maintenance", "/services/website-maintenance"]]
 const areas = [["Barnstaple", "/web-design-barnstaple"], ["Bideford", "/web-design-bideford"], ["North Devon", "/web-design-north-devon"], ["Exeter", "/web-design-exeter"], ["Plymouth", "/web-design-plymouth"], ["Torquay", "/web-design-torquay"]]
-const COPYRIGHT_YEAR = "2026"
+const COPYRIGHT_YEAR = new Date().getFullYear()
 
 export function Footer() {
   return <footer className="border-t border-border bg-card text-foreground">
