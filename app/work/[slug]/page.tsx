@@ -3,6 +3,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { ArrowLeft, ArrowUpRight } from "lucide-react"
 import { notFound } from "next/navigation"
+import { cms } from "@/lib/cms"
 
 const projects = {
   "rcs-tuning": { name: "RCS Tuning", industry: "Automotive", services: "Web design / E-commerce / SEO", image: "/images/portfolio/rcs-tuning.png", title: "A sharper digital experience for performance-led drivers.", intro: "RCS Tuning is a North Devon performance business working across ECU and TCU remapping, dyno tuning, diagnostics, performance parts and vehicle servicing. The website needed to make a technically deep offer feel clear, credible and easy to act on.", challenge: "Performance customers often arrive with a specific question: what can be improved, is it right for my vehicle and what happens next? RCS Tuning needed a digital home that could answer those questions without flattening the specialist knowledge behind the service.", approach: "We shaped the experience around clear service pathways and a confident automotive visual language. Technical services are given room to breathe, while the navigation and page hierarchy help visitors move from curiosity to a useful enquiry. The result is energetic without becoming noisy, and considered without losing the performance character of the business.", deliverables: ["Service-led website structure", "Automotive visual direction", "E-commerce-ready product pathways", "Search-friendly service content", "Responsive interface design"], details: "The work balances two audiences: drivers looking for a straightforward answer and enthusiasts who care about the detail. That meant using strong signposting, purposeful calls to action and content that can support services such as staged tuning, diagnostics and performance upgrades without overpromising a specific result.", result: "A focused digital home that makes a complex performance offer feel direct, considered and ready to act on.", technology: "Next.js / Responsive UI / SEO foundations", next: "withymead-cottage", externalUrl: "https://rcs-tuning.co.uk" },
@@ -18,18 +19,38 @@ const projects = {
 
 type Slug = keyof typeof projects
 
-export function generateStaticParams() { return Object.keys(projects).map((slug) => ({ slug })) }
+async function getCaseStudy(slug: string) {
+  const staticProject = projects[slug as Slug]
+  if (staticProject) return staticProject
+
+  const entry = await cms.getEntry("portfolio", slug)
+  if (!entry || entry.data.status !== "published") return null
+
+  return {
+    ...entry.data,
+    title: entry.data.headline,
+    next: entry.data.next ?? "rcs-tuning",
+  }
+}
+
+export async function generateStaticParams() {
+  const entries = await cms.getEntries("portfolio")
+  return [
+    ...Object.keys(projects).map((slug) => ({ slug })),
+    ...entries.filter((entry) => entry.data.status === "published").map(({ slug }) => ({ slug })),
+  ]
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
-  const project = projects[slug as Slug]
+  const project = await getCaseStudy(slug)
   if (!project) return {}
   return { title: `${project.name} Website Case Study`, description: project.intro, alternates: { canonical: `/work/${slug}` }, openGraph: { title: `${project.name} case study — Dream Pixel`, description: project.intro, images: [project.image] } }
 }
 
 export default async function CaseStudy({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const project = projects[slug as Slug]
+  const project = await getCaseStudy(slug)
   if (!project) notFound()
   const next = projects[project.next as Slug]
   const structuredData = { "@context": "https://schema.org", "@type": "CreativeWork", name: `${project.name} case study`, description: project.intro, image: `https://www.dreampixel.co.uk${project.image}`, url: `https://www.dreampixel.co.uk/work/${slug}`, creator: { "@type": "Organization", name: "Dream Pixel", url: "https://www.dreampixel.co.uk" }, about: project.industry }
