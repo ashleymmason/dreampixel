@@ -22,7 +22,7 @@ export const insights: Insight[] = [
     slug: "web-design-barnstaple-guide",
     category: "Web Design",
     title: "The complete guide to web design in Barnstaple",
-    metaTitle: "Web Design in Barnstaple: The Complete Guide | Dream Pixel",
+    metaTitle: "Web Design in Barnstaple: The Complete Guide",
     metaDescription: "The complete guide to web design in Barnstaple: what a website costs, what it should include, how to choose a designer and how local SEO gets you found.",
     excerpt: "Costs, timelines, what to look for and how local search works — everything a Barnstaple business needs to know before commissioning a website.",
     date: "10 December 2026",
