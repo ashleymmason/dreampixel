@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy-policy" },
   description:
     "Learn how Dream Pixel collects, uses, and protects your personal information. Our comprehensive privacy policy covers data protection and your rights.",
-  robots: "index, follow",
+  robots: "index, follow", openGraph: { type: "website", title: "Privacy Policy | Dream Pixel", description: "Learn how Dream Pixel collects, uses, and protects your personal information. Our comprehensive privacy policy covers data protection and your rights.", url: "/privacy-policy", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: "Privacy Policy | Dream Pixel", description: "Learn how Dream Pixel collects, uses, and protects your personal information. Our comprehensive privacy policy covers data protection and your rights.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 export default function PrivacyPolicyPage() {
