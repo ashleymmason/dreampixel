@@ -55,7 +55,7 @@ export default function ContactPage() {
                 A good project starts with a good conversation.
               </h2>
               <p className="mt-7 max-w-sm leading-7 text-muted-foreground">
-                Share the shape of the challenge. We&apos;ll bring the questions, experience and a clear next step — whether that is a project, a useful recommendation or a conversation about fit.
+                Share the shape of the challenge. We&apos;ll bring the questions, experience and a clear next step, whether that is a project, a useful recommendation or a conversation about fit.
               </p>
               <p className="mt-5 max-w-sm leading-7 text-muted-foreground">
                 Every enquiry is picked up personally by Ashley Mason, the founder of Dream Pixel, so you deal with the person doing the work from the very first message.
