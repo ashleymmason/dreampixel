@@ -1,16 +1,17 @@
 import type { Metadata } from "next"
 import { getLocation } from "@/lib/locations"
 
-const copy: Record<string, { title: string; description: string }> = {
+const copy: Record<string, { title: string; description: string; ogImage?: string }> = {
   barnstaple: {
     title: "Web Design Barnstaple | Websites & Local SEO",
     description:
       "Web design in Barnstaple by Dream Pixel, a local studio. Fast, search-ready websites, redesigns, e-commerce and local SEO for North Devon businesses.",
   },
   "north-devon": {
-    title: "Web Design North Devon | Barnstaple Studio",
+    title: "Web Design North Devon | Websites, E-commerce & Local SEO",
     description:
-      "Web design for North Devon businesses from our Barnstaple studio. Clear, fast, search-ready websites, e-commerce and local SEO across the region.",
+      "Web design across North Devon by Dream Pixel. Websites, e-commerce and local SEO for businesses in Barnstaple, Bideford, Braunton, Ilfracombe and South Molton.",
+    ogImage: "/images/dream-pixel-social-default.jpeg",
   },
   bideford: {
     title: "Web Design Bideford | Websites & Local SEO",
@@ -62,7 +63,7 @@ export function locationMetadata(slug: string): Metadata {
       title: `${title} | Dream Pixel`,
       description,
       url: path,
-      images: location ? [{ url: location.image, alt: location.imageAlt }] : undefined,
+      images: location ? [{ url: copy[slug].ogImage ?? location.image, alt: location.imageAlt }] : undefined,
     },
     twitter: { card: "summary_large_image", title: `${title} | Dream Pixel`, description },
   }
