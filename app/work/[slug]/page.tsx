@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = await getCaseStudy(slug)
   if (!project) return {}
   const metaDescription = "metaDescription" in project && project.metaDescription ? project.metaDescription : project.intro
-  return { title: `${project.name} Website Case Study`, description: metaDescription, alternates: { canonical: `/work/${slug}` }, openGraph: { title: `${project.name} case study — Dream Pixel`, description: metaDescription, images: [project.image] }, twitter: { card: "summary_large_image", title: `${project.name} Website Case Study | Dream Pixel`, description: metaDescription, images: [project.image] } }
+  return { title: `${project.name} Website Case Study`, description: metaDescription, alternates: { canonical: `/work/${slug}` }, openGraph: { title: `${project.name} Case Study | Dream Pixel`, description: metaDescription, images: [project.image] }, twitter: { card: "summary_large_image", title: `${project.name} Website Case Study | Dream Pixel`, description: metaDescription, images: [project.image] } }
 }
 
 export default async function CaseStudy({ params }: { params: Promise<{ slug: string }> }) {
