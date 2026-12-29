@@ -3,7 +3,7 @@ import Image from "next/image"
 import { ArrowUpRight } from "lucide-react"
 import { insights, categories } from "@/lib/insights"
 
-export const metadata = { title: "Insights on web design, development and SEO", description: "Practical thinking from Dream Pixel on building clearer websites and stronger digital foundations.", alternates: { canonical: "/insights" } }
+export const metadata = { title: "Insights on web design, development and SEO", description: "Practical guides and honest advice on web design, website costs, SEO and content from Dream Pixel, a web design studio in Barnstaple, North Devon.", alternates: { canonical: "/insights" }, openGraph: { type: "website", title: "Insights on Web Design, SEO and Website Costs | Dream Pixel", description: "Practical guides and honest advice on web design, website costs, SEO and content from Dream Pixel, a web design studio in Barnstaple, North Devon.", url: "/insights", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: "Insights on Web Design, SEO and Website Costs | Dream Pixel", description: "Practical guides and honest advice on web design, website costs, SEO and content from Dream Pixel, a web design studio in Barnstaple, North Devon.", images: ["/images/dream-pixel-social-default.jpeg"] } }
 
 function Meta({ item, featured = false }: { item: (typeof insights)[number]; featured?: boolean }) { return <p className={featured ? "eyebrow text-primary-foreground/90" : "eyebrow text-muted-foreground"}>{item.category} <span aria-hidden="true">/</span> {item.date} <span aria-hidden="true">/</span> {item.readTime}</p> }
 
