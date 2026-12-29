@@ -49,7 +49,9 @@ export const metadata = {
     description: "Read what businesses and creative professionals say about working with Dream Pixel.",
     url: "https://www.dreampixel.co.uk/testimonials",
     type: "website",
+    images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }],
   },
+  twitter: { card: "summary_large_image", title: "Client Testimonials | Dream Pixel Devon", description: "Read what businesses and creative professionals say about working with Dream Pixel.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 export default function TestimonialsPage() {
