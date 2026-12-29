@@ -2,7 +2,7 @@ import Link from "next/link"
 import { ArrowDown, ArrowUpRight } from "lucide-react"
 import { groupServices, serviceGroups } from "@/lib/services"
 
-export const metadata = { title: "Web Design, Development & SEO Services", description: "Web design, website development, e-commerce and SEO services from Dream Pixel, a Barnstaple studio serving North Devon businesses and beyond.", alternates: { canonical: "/services" } }
+export const metadata = { title: "Web Design, Development & SEO Services", description: "Web design, website development, e-commerce and SEO services from Dream Pixel, a Barnstaple studio serving North Devon businesses and beyond.", alternates: { canonical: "/services" }, openGraph: { type: "website", title: "Web Design, Development & SEO Services | Dream Pixel", description: "Web design, website development, e-commerce and SEO services from Dream Pixel, a Barnstaple studio serving North Devon businesses and beyond.", url: "/services", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: "Web Design, Development & SEO Services | Dream Pixel", description: "Web design, website development, e-commerce and SEO services from Dream Pixel, a Barnstaple studio serving North Devon businesses and beyond.", images: ["/images/dream-pixel-social-default.jpeg"] } }
 
 export default function ServicesPage() {
   return <main className="overflow-hidden bg-background">

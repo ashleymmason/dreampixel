@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   title: "Web Design Portfolio & Case Studies",
   description: "Explore websites and digital experiences created by Dream Pixel, a Barnstaple web design studio, for businesses across North Devon and beyond.",
   alternates: { canonical: "/portfolio" },
+  openGraph: { type: "website", title: "Web Design Portfolio & Case Studies | Dream Pixel", description: "Explore websites and digital experiences created by Dream Pixel, a Barnstaple web design studio, for businesses across North Devon and beyond.", url: "/portfolio", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] },
+  twitter: { card: "summary_large_image", title: "Web Design Portfolio & Case Studies | Dream Pixel", description: "Explore websites and digital experiences created by Dream Pixel, a Barnstaple web design studio, for businesses across North Devon and beyond.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 

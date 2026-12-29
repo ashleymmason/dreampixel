@@ -1,6 +1,6 @@
 import Link from "next/link"
 
-import { ArrowUpRight, Check, Mail, MapPin } from "lucide-react"
+import { ArrowUpRight, Check, Mail, MapPin, MessageCircle, Phone } from "lucide-react"
 import ContactForm from "@/components/contact-form"
 
 const steps = [
@@ -12,8 +12,10 @@ const steps = [
 
 export const metadata = {
   title: "Start a Web Design Project in Devon",
-  description: "Tell us what you are working on and start a conversation about a better digital experience.",
+  description: "Start your web design project with Dream Pixel in Barnstaple. Message us on WhatsApp for the quickest reply, call 07714 028676, or send the enquiry form.",
   alternates: { canonical: "/contact" },
+  openGraph: { type: "website", title: "Contact Dream Pixel | Web Design in Barnstaple", description: "Start your web design project with Dream Pixel in Barnstaple. Message us on WhatsApp for the quickest reply, call 07714 028676, or send the enquiry form.", url: "/contact", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] },
+  twitter: { card: "summary_large_image", title: "Contact Dream Pixel | Web Design in Barnstaple", description: "Start your web design project with Dream Pixel in Barnstaple. Message us on WhatsApp for the quickest reply, call 07714 028676, or send the enquiry form.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 export default function ContactPage() {
@@ -53,7 +55,10 @@ export default function ContactPage() {
                 A good project starts with a good conversation.
               </h2>
               <p className="mt-7 max-w-sm leading-7 text-muted-foreground">
-                Share the shape of the challenge. We&apos;ll bring the questions, experience and a clear next step — whether that is a project, a useful recommendation or a conversation about fit.
+                Share the shape of the challenge. We&apos;ll bring the questions, experience and a clear next step, whether that is a project, a useful recommendation or a conversation about fit.
+              </p>
+              <p className="mt-5 max-w-sm leading-7 text-muted-foreground">
+                Every enquiry is picked up personally by Ashley Mason, the founder of Dream Pixel, so you deal with the person doing the work from the very first message.
               </p>
             </div>
 
@@ -70,13 +75,21 @@ export default function ContactPage() {
             </div>
 
             <div className="grid gap-5 border-t border-border pt-6 sm:grid-cols-2 lg:grid-cols-1">
+              <a className="group flex items-start gap-3" href="https://wa.me/447714028676" target="_blank" rel="noreferrer">
+                <MessageCircle className="mt-0.5 size-4 text-primary" />
+                <span><span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">WhatsApp (quickest reply)</span><span className="text-sm text-foreground group-hover:text-primary">Message us on WhatsApp</span><span className="block text-xs leading-5 text-muted-foreground">The fastest way to reach us. Send a message and we will come back to you as soon as we can.</span></span>
+              </a>
+              <a className="group flex items-start gap-3" href="tel:+447714028676">
+                <Phone className="mt-0.5 size-4 text-primary" />
+                <span><span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Phone</span><span className="text-sm text-foreground group-hover:text-primary">+44 7714 028676</span></span>
+              </a>
               <a className="group flex items-start gap-3" href="mailto:info@dreampixel.co.uk">
                 <Mail className="mt-0.5 size-4 text-primary" />
                 <span><span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Email</span><span className="text-sm text-foreground group-hover:text-primary">info@dreampixel.co.uk</span></span>
               </a>
               <div className="flex items-start gap-3">
                 <MapPin className="mt-0.5 size-4 text-accent" />
-                <span><span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Based in</span><span className="text-sm text-foreground">Barnstaple, Devon</span></span>
+                <span><span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Based in</span><span className="text-sm text-foreground">Bishops Tawton, Barnstaple, Devon</span></span>
               </div>
             </div>
           </aside>
@@ -95,6 +108,17 @@ export default function ContactPage() {
         <div className="container grid gap-10 md:grid-cols-[1fr_auto] md:items-end">
           <div><p className="mb-5 font-mono text-xs uppercase tracking-[0.25em] text-primary-foreground/70">Not sure what you need?</p><h2 className="max-w-2xl font-display text-4xl font-medium leading-none tracking-[-0.05em] md:text-6xl">That&apos;s completely fine. Start with the rough idea.</h2></div>
           <p className="max-w-xs text-sm leading-6 text-primary-foreground/75">Your project details stay confidential. A clear brief can come later.</p>
+        </div>
+      </section>
+
+      <section className="bg-background px-6 py-16 md:px-12 md:py-24">
+        <div className="container">
+          <p className="mb-5 font-mono text-xs uppercase tracking-[0.25em] text-primary">Find us</p>
+          <h2 className="max-w-2xl font-display text-4xl font-medium leading-none tracking-[-0.05em] text-foreground md:text-6xl">Based in Bishops Tawton, just outside Barnstaple.</h2>
+          <p className="mt-6 max-w-xl leading-7 text-muted-foreground">Dream Pixel is a web design studio in Bishops Tawton, Barnstaple, Devon. We meet local clients in person across North Devon and work remotely with businesses everywhere else.</p>
+          <div className="mt-10 overflow-hidden border border-border">
+            <iframe title="Map of Bishops Tawton, Barnstaple, Devon" src="https://www.google.com/maps?q=Bishops%20Tawton%2C%20Barnstaple%2C%20Devon&z=13&output=embed" className="h-[420px] w-full" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          </div>
         </div>
       </section>
 

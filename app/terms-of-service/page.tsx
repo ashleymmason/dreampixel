@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/terms-of-service" },
   description:
     "Read Dream Pixel's terms of service covering web design, hosting, and digital marketing services. Understand our policies and your rights as a client.",
-  robots: "index, follow",
+  robots: "index, follow", openGraph: { type: "website", title: "Terms of Service | Dream Pixel", description: "Read Dream Pixel's terms of service covering web design, hosting, and digital marketing services. Understand our policies and your rights as a client.", url: "/terms-of-service", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: "Terms of Service | Dream Pixel", description: "Read Dream Pixel's terms of service covering web design, hosting, and digital marketing services. Understand our policies and your rights as a client.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 export default function TermsOfServicePage() {

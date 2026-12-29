@@ -4,7 +4,7 @@ import Link from "next/link"
 export const metadata: Metadata = {
   title: "Accessibility Statement",
   alternates: { canonical: "/accessibility" },
-  description: "Dream Pixel's commitment to making its website and digital work accessible to as many people as possible.",
+  description: "Dream Pixel's commitment to making its website and digital work accessible to as many people as possible.", openGraph: { type: "website", title: "Accessibility Statement | Dream Pixel", description: "Dream Pixel's commitment to making its website and digital work accessible to as many people as possible.", url: "/accessibility", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: "Accessibility Statement | Dream Pixel", description: "Dream Pixel's commitment to making its website and digital work accessible to as many people as possible.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 export default function AccessibilityPage() {
