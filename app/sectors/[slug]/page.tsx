@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const sector = getSector(slug)
   if (!sector) return {}
-  return { title: `${sector.title} | Barnstaple & North Devon`, description: sector.metaDescription, alternates: { canonical: `/sectors/${sector.slug}` }, openGraph: { title: `${sector.title} | Dream Pixel`, description: sector.metaDescription, type: "website" } }
+  return { title: `${sector.title} | Barnstaple & North Devon`, description: sector.metaDescription, alternates: { canonical: `/sectors/${sector.slug}` }, openGraph: { title: `${sector.title} | Dream Pixel`, description: sector.metaDescription, type: "website", url: `/sectors/${sector.slug}`, images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: `${sector.title} | Dream Pixel`, description: sector.metaDescription, images: ["/images/dream-pixel-social-default.jpeg"] } }
 }
 
 export default async function SectorPage({ params }: { params: Promise<{ slug: string }> }) {
