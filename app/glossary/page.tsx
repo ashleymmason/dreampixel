@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Web Design & SEO Glossary",
   description: "Web design, SEO, development and digital marketing terms explained in plain English. Explore the Dream Pixel Digital Dictionary.",
   alternates: { canonical: "/glossary" },
-  openGraph: { title: "Digital Dictionary | Dream Pixel", description: "Digital terms explained in plain English, without the agency waffle.", url: "/glossary" },
+  openGraph: { title: "Digital Dictionary | Dream Pixel", description: "Digital terms explained in plain English, without the agency waffle.", url: "/glossary", images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: "Digital Dictionary | Dream Pixel", description: "Digital terms explained in plain English, without the agency waffle.", images: ["/images/dream-pixel-social-default.jpeg"] },
 }
 
 const categoryDescriptions: Record<(typeof glossaryCategories)[number], string> = {
