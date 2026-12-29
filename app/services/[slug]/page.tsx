@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const service = getService(slug)
   if (!service) return {}
-  return { title: ({ content: "Website Content & Copywriting in Devon", ecommerce: "E-commerce Web Design in Devon", "digital-pr": "Digital PR & Link Building in Devon" } as Record<string, string>)[service.slug] ?? `${service.shortTitle} in Barnstaple & North Devon`, description: service.metaDescription ?? service.description, alternates: { canonical: `/services/${service.slug}` }, openGraph: { title: `${service.shortTitle} | Dream Pixel`, description: service.metaDescription ?? service.description, type: "website" } }
+  return { title: ({ content: "Website Content & Copywriting in Devon", ecommerce: "E-commerce Web Design in Devon", "digital-pr": "Digital PR & Link Building in Devon" } as Record<string, string>)[service.slug] ?? `${service.shortTitle} in Barnstaple & North Devon`, description: service.metaDescription ?? service.description, alternates: { canonical: `/services/${service.slug}` }, openGraph: { title: `${service.shortTitle} | Dream Pixel`, description: service.metaDescription ?? service.description, type: "website", url: `/services/${service.slug}`, images: [{ url: "/images/dream-pixel-social-default.jpeg", width: 1600, height: 900, alt: "Dream Pixel" }] }, twitter: { card: "summary_large_image", title: `${service.shortTitle} | Dream Pixel`, description: service.metaDescription ?? service.description, images: ["/images/dream-pixel-social-default.jpeg"] } }
 }
 
 export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
